@@ -10,14 +10,14 @@ import java.util.List;
 @Service
 @RequiredArgsConstructor
 public class TodoService {
+    private final ArrayList<Todo> arrayList;
 
     public List<Todo> getTodos() {
         return new ArrayList<>();
     }
 
     public List<Todo> saveTodo(Todo todo) {
-        List<Todo> todos = new ArrayList<>();
-        todos.add(todo);
-        return todos;
+        arrayList.add(todo);
+        return arrayList;
     }
 }
